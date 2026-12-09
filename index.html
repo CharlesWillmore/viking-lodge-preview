@@ -7,7 +7,7 @@
   <meta name="description" content="Viking Lodge No. 394 in Brisbane.">
   <title>Home | Viking Lodge No. 394</title>
   <link rel="stylesheet" href="css/tokens.css">
-  <link rel="stylesheet" href="css/site.css">
+  <link rel="stylesheet" href="css/site.css?v=2">
   <script src="js/site.js" defer></script>
 </head>
 <body id="top">
@@ -19,7 +19,10 @@
       </a>
       <button class="menu-toggle" id="menu-toggle" type="button" aria-controls="site-nav"
         aria-expanded="false" aria-label="Menu" hidden>
-        <img src="assets/images/menu-arrows.svg" width="41" height="29" alt="">
+        <svg class="menu-toggle__icon" width="41" height="29" viewBox="0 0 41 29" aria-hidden="true" focusable="false">
+          <use class="menu-toggle__axe--top" href="assets/images/menu-arrows.svg?v=2#axe-top"></use>
+          <use class="menu-toggle__axe--bottom" href="assets/images/menu-arrows.svg?v=2#axe-bottom"></use>
+        </svg>
       </button>
       <nav class="site-nav" id="site-nav" aria-label="Main navigation">
         <ul>
