@@ -131,16 +131,13 @@ p:last-child { margin-block-end: 0; }
 .menu-toggle__axe--top { transform-origin: 20.5px 6.7px; }
 .menu-toggle__axe--bottom { transform-origin: 20.5px 22.7px; }
 
-.menu-toggle[aria-expanded="true"] .menu-toggle__axe--top {
-  transform: translateY(8px) rotate(42deg) scaleY(-1);
-}
+.menu-toggle__mirror,
+.menu-toggle[aria-expanded="true"] .menu-toggle__axe--top { display: none; }
+
+.menu-toggle[aria-expanded="true"] .menu-toggle__mirror { display: inline; }
 
 .menu-toggle[aria-expanded="true"] .menu-toggle__axe--bottom {
   transform: translateY(-8px) rotate(-42deg) scaleY(-1);
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .menu-toggle__icon use { transition: transform 160ms ease; }
 }
 
 .home-hero {
