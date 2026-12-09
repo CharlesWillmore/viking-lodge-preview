@@ -109,7 +109,7 @@ p:last-child { margin-block-end: 0; }
 }
 
 .site-nav a:hover { color: var(--gold); }
-.site-nav a[aria-current="page"] { color: var(--gold); text-decoration: underline; }
+.site-nav a[aria-current="page"] { color: var(--gold); }
 .site-nav__pending { color: #aaaac6; }
 
 .menu-toggle {
@@ -132,11 +132,11 @@ p:last-child { margin-block-end: 0; }
 .menu-toggle__axe--bottom { transform-origin: 20.5px 22.7px; }
 
 .menu-toggle[aria-expanded="true"] .menu-toggle__axe--top {
-  transform: translateY(8px) rotate(42deg);
+  transform: translateY(8px) rotate(42deg) scaleY(-1);
 }
 
 .menu-toggle[aria-expanded="true"] .menu-toggle__axe--bottom {
-  transform: translateY(-8px) rotate(-42deg);
+  transform: translateY(-8px) rotate(-42deg) scaleY(-1);
 }
 
 @media (prefers-reduced-motion: no-preference) {
