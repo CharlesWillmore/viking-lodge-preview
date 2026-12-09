@@ -167,22 +167,11 @@ p:last-child { margin-block-end: 0; }
   background: linear-gradient(90deg, rgb(6 20 37 / 48%), rgb(6 20 37 / 12%));
 }
 
-.home-hero__motion {
-  position: absolute;
-  z-index: 1;
-  inset: auto var(--page-gutter) 0.75rem auto;
-  padding: 0.35rem 0.65rem;
-  color: white;
-  background: var(--navy);
-  border: 1px solid currentColor;
-  cursor: pointer;
-}
-
 .home-hero__inner {
   position: relative;
   grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
   min-height: clamp(32rem, 47vw, 42rem);
-  padding-block: 1.25rem clamp(3.75rem, 4vw, 4rem);
+  padding-block: 1.25rem clamp(2rem, 4vw, 4rem);
 }
 
 .home-hero h1 {
