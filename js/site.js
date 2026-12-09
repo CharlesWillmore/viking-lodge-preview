@@ -48,6 +48,8 @@ if (waves && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
       source.src = source.dataset.src;
     }
   }
+  const poster = waves.parentElement.querySelector("picture img");
+  waves.poster = poster.currentSrc || poster.src;
   waves.muted = true;
   waves.load();
   waves.play().catch(() => {});
