@@ -189,7 +189,7 @@ p:last-child { margin-block-end: 0; }
   position: relative;
   grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
   min-height: clamp(32rem, 47vw, 42rem);
-  padding-block: 1.25rem clamp(2rem, 4vw, 4rem);
+  padding-block: 1.25rem clamp(3.75rem, 4vw, 4rem);
 }
 
 .home-hero h1 {
