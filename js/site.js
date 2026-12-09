@@ -63,7 +63,6 @@ if (waves && waveControl) {
 
   waveControl.hidden = false;
   waves.addEventListener('playing', () => {
-    waves.classList.add('is-playing');
     waveControl.textContent = 'Pause waves';
   });
   waves.addEventListener('pause', () => {

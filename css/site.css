@@ -158,8 +158,7 @@ p:last-child { margin-block-end: 0; }
 }
 
 .home-hero__media { z-index: -2; }
-.home-hero__video { z-index: -1; visibility: hidden; }
-.home-hero__video.is-playing { visibility: visible; }
+.home-hero__video { z-index: -1; }
 .home-hero__media img, .home-hero__video { width: 100%; height: 100%; object-fit: cover; }
 .home-hero::before {
   z-index: 0;
