@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="description" content="Compare body typography settings for the Viking Lodge website.">
+  <title>Body typography | Viking Lodge</title>
+  <link rel="stylesheet" href="css/typography.css">
+  <script src="js/typography.js" defer></script>
+</head>
+<body>
+  <main class="page">
+    <header class="page-header">
+      <p class="site-name">Viking Lodge</p>
+      <h1>Body typography</h1>
+      <p class="page-intro">Compare the Illustrator settings with an adjustable Inter Variable specimen.</p>
+    </header>
+
+    <form id="typography-controls" class="settings" aria-labelledby="settings-heading">
+      <div class="section-header">
+        <h2 id="settings-heading">Trial settings</h2>
+        <button class="button" type="reset">Reset</button>
+      </div>
+
+      <div class="controls">
+        <div class="control">
+          <div class="control-label">
+            <label for="font-size">Font size</label>
+            <output id="font-size-value" for="font-size">16px</output>
+          </div>
+          <input id="font-size" name="font-size" type="range" min="12" max="24" step="0.5" value="16">
+        </div>
+        <div class="control">
+          <div class="control-label">
+            <label for="leading">Leading</label>
+            <output id="leading-value" for="leading">24px</output>
+          </div>
+          <input id="leading" name="leading" type="range" min="16" max="40" step="0.5" value="24">
+        </div>
+        <div class="control">
+          <div class="control-label">
+            <label for="tracking">Tracking <span class="label-detail">(Adobe units)</span></label>
+            <output id="tracking-value" for="tracking">−10</output>
+          </div>
+          <input id="tracking" name="tracking" type="range" min="-50" max="50" step="1" value="-10">
+        </div>
+        <div class="control">
+          <div class="control-label">
+            <label for="font-weight">Font weight</label>
+            <output id="font-weight-value" for="font-weight">400 · Regular</output>
+          </div>
+          <input id="font-weight" name="font-weight" type="range" min="100" max="900" step="10" value="400">
+        </div>
+        <div class="control">
+          <div class="control-label">
+            <label for="column-width">Max column width</label>
+            <output id="column-width-value" for="column-width">600px</output>
+          </div>
+          <input id="column-width" name="column-width" type="range" min="300" max="700" step="10" value="600">
+        </div>
+        <div class="control">
+          <div class="control-label">
+            <label for="paragraph-spacing">Paragraph spacing</label>
+            <output id="paragraph-spacing-value" for="paragraph-spacing">16px</output>
+          </div>
+          <input id="paragraph-spacing" name="paragraph-spacing" type="range" min="0" max="40" step="1" value="16">
+        </div>
+        <div class="control">
+          <div class="control-label">
+            <label for="optical-size">Optical size</label>
+            <output id="optical-size-value" for="optical-size optical-auto">Auto</output>
+          </div>
+          <div class="optical-options">
+            <input id="optical-size" name="optical-size" type="range" min="14" max="32" step="0.5" value="16" disabled>
+            <label class="checkbox-label" for="optical-auto">
+              <input id="optical-auto" name="optical-auto" type="checkbox" checked>
+              Auto
+            </label>
+          </div>
+        </div>
+        <div class="colour-controls">
+          <div class="colour-control">
+            <label for="text-colour">Text colour</label>
+            <div class="colour-value">
+              <input id="text-colour" name="text-colour" type="color" value="#222222">
+              <output id="text-colour-value" for="text-colour">#222222</output>
+            </div>
+          </div>
+          <div class="colour-control">
+            <label for="background-colour">Background</label>
+            <div class="colour-value">
+              <input id="background-colour" name="background-colour" type="color" value="#ffffff">
+              <output id="background-colour-value" for="background-colour">#ffffff</output>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="presets" aria-labelledby="presets-label" role="group">
+        <span id="presets-label">Presets</span>
+        <button class="button preset" type="button" data-preset="A" aria-pressed="true">A · Original</button>
+        <button class="button preset" type="button" data-preset="B" aria-pressed="false">B · Slightly tighter</button>
+        <button class="button preset" type="button" data-preset="C" aria-pressed="false">C · Tighter</button>
+        <button class="button preset" type="button" data-preset="D" aria-pressed="false">D · More compact</button>
+        <button class="button preset" type="button" data-preset="E" aria-pressed="false">E · More generous</button>
+        <button class="button preset" type="button" data-preset="viking-body" aria-pressed="false">Viking body</button>
+      </div>
+      <noscript><p>Enable JavaScript to use the typography controls.</p></noscript>
+    </form>
+
+    <div class="comparison">
+      <section class="sample" aria-labelledby="control-heading">
+        <header class="sample-header">
+          <h2 id="control-heading">Fixed control</h2>
+          <p>Inter Regular · 16px size · 24px leading · −10 tracking</p>
+        </header>
+        <div class="sample-surface">
+          <div class="specimen" id="control-specimen">
+            <p>The Reverend Canon William Perry French Morris, the founder of the Church of England Grammar School (now the Anglican Church Grammar School) in 1912, had as his hero, St. Magnus. Indeed, the school was originally called "St. Magnus Collegiate School”. St.Magnus was a Viking who became a Christian and was ultimately martyred. Making him the patron Saint of his embryo school, Morris designed a crest with battle axes to stand for fierce Viking courage, crossed to show self-sacrifice and surmounted by a Viking helmet, not with the traditional horns but with the Wings of an Eagle.</p>
+            <p>The first school "house" became Magnus, the school magazine became "The Viking" and the swimming test demanded from every new pupil, and taking precedence over all other activities, was called the “Viking”. These cultural values are the ones that have helped shape Viking Lodge over the years.</p>
+          </div>
+        </div>
+      </section>
+      <section class="sample" aria-labelledby="trial-heading">
+        <header class="sample-header">
+          <h2 id="trial-heading">Adjustable trial</h2>
+          <p>Inter Variable</p>
+        </header>
+        <div class="sample-surface" id="trial-surface">
+          <div class="specimen" id="trial-specimen">
+            <p>The Reverend Canon William Perry French Morris, the founder of the Church of England Grammar School (now the Anglican Church Grammar School) in 1912, had as his hero, St. Magnus. Indeed, the school was originally called "St. Magnus Collegiate School”. St.Magnus was a Viking who became a Christian and was ultimately martyred. Making him the patron Saint of his embryo school, Morris designed a crest with battle axes to stand for fierce Viking courage, crossed to show self-sacrifice and surmounted by a Viking helmet, not with the traditional horns but with the Wings of an Eagle.</p>
+            <p>The first school "house" became Magnus, the school magazine became "The Viking" and the swimming test demanded from every new pupil, and taking precedence over all other activities, was called the “Viking”. These cultural values are the ones that have helped shape Viking Lodge over the years.</p>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <section class="css-panel" aria-labelledby="css-heading">
+      <div class="section-header">
+        <h2 id="css-heading">Corresponding CSS</h2>
+        <div class="copy-actions">
+          <span id="copy-status" role="status"></span>
+          <button class="button" type="button" id="copy-css">Copy CSS</button>
+        </div>
+      </div>
+      <pre tabindex="0" aria-label="CSS for the adjustable trial"><code id="corresponding-css"></code></pre>
+    </section>
+
+    <footer class="page-footer">
+      <a href="assets/fonts/InterVariable-OFL.txt">Inter Variable licence</a>
+    </footer>
+  </main>
+</body>
+</html>

@@ -1,0 +1,63 @@
+@font-face {
+  font-family: Besley;
+  src: url("../assets/fonts/Besley-Regular.otf") format("opentype");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: Besley;
+  src: url("../assets/fonts/Besley-Bold.otf") format("opentype");
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: Inter;
+  src: url("../assets/fonts/Inter-Variable.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Inter Variable";
+  src: url("../assets/fonts/InterVariable.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+:root {
+  --navy: #090759;
+  --gold: #fcb714;
+  --ink: #161616;
+  --paper: #fff;
+  --callout-grey: #e3e5e6;
+  --values-blue: #e5f0f9;
+  --members-blue: #e5f5fc;
+  --border-grey: #b5b9bd;
+
+  --font-display: Besley, Georgia, serif;
+  --font-body: Inter, Arial, sans-serif;
+  --font-prose: "Inter Variable", sans-serif;
+  --heading-word-spacing: -0.03em;
+  --heading-tracking: normal;
+  --title-size: clamp(2.25rem, 3.3vw, 3.25rem);
+  --section-heading-size: clamp(1.625rem, 2.55vw, 2.25rem);
+  --body-size: 1rem;
+  --body-weight: 460;
+  --body-leading: 1.625;
+  --body-tracking: -0.006em;
+  --body-measure: 600px;
+  --body-colour: #666;
+  --paragraph-gap: 1rem;
+  --small-size: 0.875rem;
+
+  --content-width: 78rem;
+  --page-gutter: clamp(1.25rem, 4.2vw, 3.625rem);
+  --column-gap: clamp(1.5rem, 3.5vw, 3rem);
+  --section-space: clamp(3rem, 5.2vw, 5rem);
+}
