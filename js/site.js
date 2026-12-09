@@ -38,3 +38,23 @@ if (inquiryForm && formStatus) {
 
   inquiryForm.querySelector('button[type="submit"]').disabled = false;
 }
+
+const waves = document.querySelector('.home-hero__video');
+const waveControl = document.querySelector('.home-hero__motion');
+
+if (waves && waveControl) {
+  waves.addEventListener('playing', () => {
+    waveControl.hidden = false;
+    waveControl.textContent = 'Pause waves';
+  });
+  waves.addEventListener('pause', () => {
+    waveControl.textContent = 'Play waves';
+  });
+  waveControl.addEventListener('click', () => {
+    if (waves.paused) {
+      waves.play().catch(() => {});
+    } else {
+      waves.pause();
+    }
+  });
+}
