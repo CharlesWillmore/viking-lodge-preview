@@ -587,12 +587,16 @@ p:last-child { margin-block-end: 0; }
   visibility: visible;
 }
 
+.home-tile--freemasonry .home-tile__title {
+  color: #fcf1b4;
+}
+
 .home-tile__title {
   position: absolute;
   inset: 4% 4% auto;
   margin: 0;
   font-family: var(--font-prose);
-  font-weight: 200;
+  font-weight: 100;
   letter-spacing: 0.06em;
   word-spacing: normal;
   text-transform: uppercase;
