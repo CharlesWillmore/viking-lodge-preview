@@ -72,3 +72,38 @@ if (compass && closeQuotation) {
     if (event.key === 'Escape') setQuotationOpen(false);
   });
 }
+
+const freemasonryVideo = document.querySelector('.home-tile__video');
+
+if (freemasonryVideo) {
+  const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
+
+  freemasonryVideo.addEventListener('playing', () => {
+    freemasonryVideo.dataset.playing = '';
+  });
+
+  const observer = new IntersectionObserver(([entry]) => {
+    if (!entry.isIntersecting || reducedMotion.matches) {
+      freemasonryVideo.pause();
+      return;
+    }
+
+    const cut = matchMedia('(width < 600px)').matches ? 'mobile'
+      : matchMedia('(width <= 1024px)').matches ? 'tablet' : 'desktop';
+    const source = freemasonryVideo.dataset[cut];
+    if (freemasonryVideo.getAttribute('src') !== source) {
+      delete freemasonryVideo.dataset.playing;
+      freemasonryVideo.src = source;
+    }
+
+    freemasonryVideo.muted = true;
+    freemasonryVideo.play().catch(() => {});
+  });
+
+  observer.observe(freemasonryVideo);
+  reducedMotion.addEventListener('change', () => {
+    delete freemasonryVideo.dataset.playing;
+    observer.unobserve(freemasonryVideo);
+    observer.observe(freemasonryVideo);
+  });
+}
