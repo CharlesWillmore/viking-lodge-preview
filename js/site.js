@@ -54,3 +54,14 @@ if (waves && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
   waves.load();
   waves.play().catch(() => {});
 }
+
+const compass = document.querySelector('.home-hero__compass');
+const quotation = document.querySelector('#home-hero-info');
+
+if (compass && quotation) {
+  compass.addEventListener('click', () => {
+    const open = quotation.hidden;
+    quotation.hidden = !open;
+    compass.setAttribute('aria-expanded', String(open));
+  });
+}

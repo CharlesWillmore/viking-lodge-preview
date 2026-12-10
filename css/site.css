@@ -183,6 +183,67 @@ p:last-child { margin-block-end: 0; }
 }
 
 .home-hero h1 strong { font-weight: 700; }
+
+.home-hero__compass {
+  display: grid;
+  place-items: center;
+  min-width: 44px;
+  min-height: 44px;
+  margin-block-start: 1.25rem;
+  padding: 0;
+  border: 0;
+  color: var(--gold);
+  background: transparent;
+  cursor: pointer;
+}
+
+/* Viking compass symbol, from Compass_Symbol.pdf (Illustrator).
+   Cycle (5.7 s, repeats forever):
+   0.0–0.5 s  pointers grow outward  → hold → vanish     (flash 1)
+   1.0–1.5 s  pointers grow outward  → hold → vanish     (flash 2)
+   2.0–2.5 s  pointers grow outward  → stay for 3 s      (flash 3)
+   5.5–5.7 s  pointers clear, back to the circle alone, and the cycle restarts. */
+.compass__ring { fill: none; stroke: #FCB714; stroke-width: 1; }
+.compass__pointer {
+  fill: #FCB714;
+  transform-box: fill-box;
+  animation: compass-flash 5.7s infinite;
+}
+/* each pointer grows from its inner tip (next to the centre) outward */
+.compass__n { transform-origin: 50% 100%; }
+.compass__s { transform-origin: 50% 0%; }
+.compass__e { transform-origin: 0% 50%; }
+.compass__w { transform-origin: 100% 50%; }
+.compass__n, .compass__s { --grow: scaleY(0); }
+.compass__e, .compass__w { --grow: scaleX(0); }
+
+@keyframes compass-flash {
+  /* flash 1 */
+  0%      { transform: var(--grow); opacity: 1; animation-timing-function: cubic-bezier(.2,.7,.3,1); }
+  8.77%   { transform: none; opacity: 1; }
+  14.04%  { transform: none; opacity: 1; animation-timing-function: ease-in; }
+  15.79%  { transform: none; opacity: 0; }
+  15.96%  { transform: var(--grow); opacity: 0; }
+  /* flash 2 */
+  17.54%  { transform: var(--grow); opacity: 1; animation-timing-function: cubic-bezier(.2,.7,.3,1); }
+  26.32%  { transform: none; opacity: 1; }
+  31.58%  { transform: none; opacity: 1; animation-timing-function: ease-in; }
+  33.33%  { transform: none; opacity: 0; }
+  33.51%  { transform: var(--grow); opacity: 0; }
+  /* flash 3 – stays */
+  35.09%  { transform: var(--grow); opacity: 1; animation-timing-function: cubic-bezier(.2,.7,.3,1); }
+  43.86%  { transform: none; opacity: 1; }
+  96.49%  { transform: none; opacity: 1; animation-timing-function: ease-in; }
+  98.25%  { transform: none; opacity: 0; }
+  98.42%  { transform: var(--grow); opacity: 0; }
+  100%    { transform: var(--grow); opacity: 1; }
+}
+
+/* people who turn off motion see the finished symbol */
+@media (prefers-reduced-motion: reduce) {
+  .compass__pointer { animation: none; }
+}
+
 .home-hero .callout { color: var(--ink); }
 
 .home-hero__degree {
