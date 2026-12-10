@@ -187,9 +187,10 @@ p:last-child { margin-block-end: 0; }
 .home-hero__compass {
   display: grid;
   place-items: center;
-  min-width: 44px;
+  inline-size: 44px;
   min-height: 44px;
   margin-block-start: 1.25rem;
+  margin-inline: 0;
   padding: 0;
   border: 0;
   color: var(--gold);
