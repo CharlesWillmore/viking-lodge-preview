@@ -57,11 +57,18 @@ if (waves && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
 
 const compass = document.querySelector('.home-hero__compass');
 const quotation = document.querySelector('#home-hero-info');
+const closeQuotation = quotation?.querySelector('.home-hero__close');
 
-if (compass && quotation) {
-  compass.addEventListener('click', () => {
-    const open = quotation.hidden;
+if (compass && closeQuotation) {
+  function setQuotationOpen(open) {
     quotation.hidden = !open;
     compass.setAttribute('aria-expanded', String(open));
+    (open ? closeQuotation : compass).focus({ preventScroll: true });
+  }
+
+  compass.addEventListener('click', () => setQuotationOpen(quotation.hidden));
+  closeQuotation.addEventListener('click', () => setQuotationOpen(false));
+  quotation.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape') setQuotationOpen(false);
   });
 }

@@ -70,6 +70,7 @@ p:last-child { margin-block-end: 0; }
 
 .site-header {
   --header-rule-width: 4px;
+  --header-logo-width: clamp(11rem, 21.4vw, 18.25rem);
   position: relative;
   z-index: 2;
   background: var(--navy);
@@ -87,7 +88,7 @@ p:last-child { margin-block-end: 0; }
 }
 
 .brand { display: inline-block; flex: 0 1 auto; }
-.brand img { width: clamp(11rem, 21.4vw, 18.25rem); height: auto; }
+.brand img { width: var(--header-logo-width); height: auto; }
 
 .site-nav ul {
   display: flex;
@@ -193,10 +194,12 @@ p:last-child { margin-block-end: 0; }
   margin-inline: 0;
   padding: 0;
   border: 0;
-  color: var(--gold);
+  color: var(--paper);
   background: transparent;
   cursor: pointer;
 }
+
+.home-hero__compass[aria-expanded="true"] { visibility: hidden; }
 
 /* Viking compass symbol, from Compass_Symbol.pdf (Illustrator).
    Cycle (5.7 s, repeats forever):
@@ -204,9 +207,9 @@ p:last-child { margin-block-end: 0; }
    1.0–1.5 s  pointers grow outward  → hold → vanish     (flash 2)
    2.0–2.5 s  pointers grow outward  → stay for 3 s      (flash 3)
    5.5–5.7 s  pointers clear, back to the circle alone, and the cycle restarts. */
-.compass__ring { fill: none; stroke: #FCB714; stroke-width: 1; }
+.compass__ring { fill: none; stroke: currentColor; stroke-width: 1; }
 .compass__pointer {
-  fill: #FCB714;
+  fill: currentColor;
   transform-box: fill-box;
   animation: compass-flash 5.7s infinite;
 }
@@ -245,7 +248,21 @@ p:last-child { margin-block-end: 0; }
   .compass__pointer { animation: none; }
 }
 
-.home-hero .callout { color: var(--ink); }
+.home-hero .callout { position: relative; color: var(--ink); }
+
+.home-hero__close {
+  position: absolute;
+  inset: 0.5rem 0.5rem auto auto;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 0;
+  color: inherit;
+  background: transparent;
+  cursor: pointer;
+}
 
 .home-hero__degree {
   display: inline-grid;
@@ -446,13 +463,20 @@ p:last-child { margin-block-end: 0; }
 .footer-inner { display: flex; gap: 0.75rem 1.5rem; justify-content: space-between; align-items: center; flex-wrap: wrap; }
 .footer-inner p { margin: 0; }
 
+@media (width > 56rem) {
+  .site-nav ul {
+    /* The logo artwork baseline is 12 of 293 units below its vertical centre. */
+    transform: translateY(calc(var(--header-logo-width) * 0.041 - 0.35em));
+  }
+}
+
 @media (max-width: 56rem) {
   .header-inner {
     flex-wrap: wrap;
     gap: 0;
     padding-block: 1.55rem;
   }
-  .brand img { width: min(14rem, 62vw); }
+  .brand img { width: min(14.7rem, 65.1vw); }
   .menu-toggle { display: grid; place-items: center; }
   .site-nav { flex: 1 0 100%; padding-block-start: 0.75rem; }
   .site-nav ul {
@@ -476,6 +500,13 @@ p:last-child { margin-block-end: 0; }
 
 @media (max-width: 50rem) {
   .two-column, .inquiry__inner { grid-template-columns: minmax(0, 1fr); }
+  .home-hero__inner { padding-block-start: var(--page-gutter); }
+  .home-hero h1 {
+    margin-block-start: 0;
+    text-box-trim: trim-start;
+    text-box-edge: cap alphabetic;
+  }
+  .home-hero__inner:has(#home-hero-info:not([hidden])) .home-hero__intro { display: none; }
   .hero { min-height: clamp(15rem, 49vw, 25rem); }
   .hero__figure { inset-block-end: -2rem; width: min(45%, 14.5rem); height: calc(100% + 2rem); }
   .member-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
