@@ -9,6 +9,8 @@
   <link rel="stylesheet" href="css/tokens.css">
   <link rel="stylesheet" href="css/site.css?v=16">
   <script src="js/site.js?v=12" defer></script>
+  <link rel="stylesheet" href="css/why.css">
+  <script src="js/history.js" defer></script>
 </head>
 <body id="top">
   <a class="skip-link" href="#main">Skip to content</a>
@@ -42,64 +44,38 @@
   </header>
 
   <main id="main">
-    <div class="hero">
-      <div class="container hero__inner">
-        <img class="hero__figure" src="assets/images/magnus.webp"
-          alt="Painted figure of St Magnus in a red cloak">
-      </div>
-    </div>
+    <picture class="why-hero">
+      <source media="(max-width: 50rem)" srcset="assets/history/small.webp">
+      <img src="assets/history/hero.webp" alt="St Magnus in a red cloak against a stone wall">
+    </picture>
 
     <section class="section intro" id="why-viking" aria-labelledby="why-heading">
       <div class="container two-column">
         <div class="intro__copy body-copy">
           <h1 id="why-heading">Why Viking?</h1>
           <p class="lead">A good question &amp; one that deserves a comprehensive answer…</p>
-          <p>There are many great Lodges on the register of the United Grand Lodge of Queensland. They all contain good men from a wide variety of backgrounds. So why choose Viking?</p>
-          <p>That is a good question. It is partly answered by the Lodge’s history and an appreciation of the extraordinarily talented men that have formed the Lodge for more than seventy-five years.</p>
-
-          <h2>Brief background</h2>
-          <p>The Reverend Canon William Perry French Morris founded the Church of England Grammar School, now the Anglican Church Grammar School, in 1912. St Magnus was his hero, and the school was originally called St Magnus Collegiate School.</p>
-          <p>Making St Magnus the patron saint of his school, Morris designed a crest with battle axes to stand for Viking courage, crossed to show self-sacrifice and surmounted by a Viking helmet with the wings of an eagle.</p>
-          <p>The first school house became Magnus, the school magazine became <cite>The Viking</cite>, and the swimming test demanded from every new pupil was called the Viking.</p>
+          <p>There are many great Lodges on the register of the United Grand Lodge of Queensland — they all contain good men from a wide variety of backgrounds. So if you are considering joining a lodge, why choose Viking (Churchie’s masonic lodge)?</p>
+          <p>It is partly answered by the lodge’s history and an appreciation of the extraordinarily talented men that have formed the lodge for more than seventy-five years.</p>
         </div>
-
-        <aside class="callout callout--magnus" aria-labelledby="magnus-heading">
-          <h2 id="magnus-heading">St Magnus the Martyr</h2>
-          <p>St Magnus the Martyr, Churchie’s patron saint, was a Viking earl remembered for his faith, courage and commitment to peace. His example continues to inspire lives of character, compassion and service within the school community.</p>
-          <p>Also known as Saint Magnus of Orkney, he was renowned for his piety, integrity and peaceful nature. Betrayed by his cousin and rival, Earl Håkon Paulsson, Magnus was executed on Egilsay around 1117. His subsequent canonisation inspired his nephew Rognvald to found St Magnus Cathedral in Kirkwall, Orkney, in 1137.</p>
-        </aside>
+        <button id="history" aria-haspopup="dialog" aria-controls="presentation">
+          <img src="assets/history/cover.webp" alt="">
+          View brief Viking History <span aria-hidden="true">→</span>
+        </button>
       </div>
     </section>
 
-    <section class="image-banner swim-banner" aria-labelledby="swim-heading">
-      <div class="container banner-copy">
-        <h2 id="swim-heading">The swimming test demanded of every new pupil was known as the Viking…</h2>
-      </div>
-    </section>
-
-    <section class="section history" id="history" aria-labelledby="history-heading">
-      <div class="container two-column">
-        <div class="body-copy">
-          <h2 id="history-heading">The formation of Viking Lodge</h2>
-          <p>The Masonic Lodge, formed in 1947 principally for school members, was naturally called Viking. The badge selected for the new institution shows the same helmet, now beneath the square and compasses, surrounded by a circle containing four stars and the Lodge name.</p>
-          <p>Morris never lost his love of Vikings or of the water. In his old age he cast his mind back to his first Viking test, to swim across Oxley Creek and back.</p>
-          <blockquote>
-            <p>Where the tides slip out to sea, Sandy Cove is dear to me:<br>White sails slide, and eagles fly <em>Alis aquilae</em>.</p>
-          </blockquote>
-          <p>Viking Lodge was consecrated on 30 August 1947. It was the first school lodge formed under the jurisdiction of the United Grand Lodge of Queensland. Similar lodges existed in other states of the Commonwealth, formed mostly by old boys through their involvement with old boys’ associations or clubs and a common loyalty to their school.</p>
-          <p>In the record of the first 25 years of Viking, P. V. O. Fleming refers to five men who were the driving force behind the Lodge’s inauguration. Byrne Hart, L. A. Little, J. L. Mactaggart, W. C. Poulsen and G. Ward were all Past Masters of Lamington Lodge, which sponsored the petition for the warrant to hold the new Lodge.</p>
-          <p>Each had links with the school, served as a Foundation Past Master and embraced the principles and philosophy behind it.</p>
-        </div>
-
-        <aside class="callout callout--sacred" aria-labelledby="sacred-heading">
-          <div class="body-copy">
-            <h2 id="sacred-heading">The Volume of the Sacred Law</h2>
-            <p>Each candidate in Freemasonry swears an oath on what is called the Volume of the Sacred Law.</p>
-          </div>
-          <img src="assets/images/sacred-law.webp" alt="Viking Lodge No. 394 crest on the cover of the Volume of the Sacred Law" loading="lazy">
-        </aside>
-      </div>
-    </section>
+    <dialog id="presentation" aria-label="Viking Lodge history">
+      <picture>
+        <source media="(orientation: portrait)">
+        <img alt="">
+      </picture>
+      <button class="dismiss" aria-label="Close history" autofocus>×</button>
+      <button class="step prev" aria-label="Previous slide"></button>
+      <button class="step next" aria-label="Next slide"></button>
+      <div class="dots"></div>
+      <div class="count" role="status"></div>
+      <a href="#contact" hidden aria-label="Contact Viking Lodge Secretary"></a>
+    </dialog>
 
     <section class="image-banner ian-banner" aria-labelledby="ian-heading">
       <div class="container banner-copy">
@@ -112,24 +88,24 @@
       <div class="container two-column">
         <div>
           <h2 id="values-heading">Viking Values are based on holistic growth</h2>
-          <p>The values of Viking Lodge broadly reflect those of the school. The Lodge provides a place for men to develop, whether they attended the school or not.</p>
-          <p>These values define our behaviour and what we expect from candidates thinking of joining Viking Lodge.</p>
+          <p>The values of Viking Lodge broadly reflect those of the school. The school’s lodge provides a vehicle for the progression of any man (whether he has been to the school or not).</p>
+          <p>These are the values that we cherish – these values define our behaviour. This is what we expect from candidates who are thinking of joining Viking Lodge.</p>
         </div>
         <ul class="values-grid" role="list">
           <li class="values-tile">
-            <h3><strong>Academic</strong><br>Excellence</h3>
+            <h3>Academic<br><span>Excellence</span></h3>
             <img class="value-icon" src="assets/images/value-academic.webp" alt="" loading="lazy">
           </li>
           <li class="values-tile">
-            <h3><strong>Personal</strong><br>Growth</h3>
+            <h3>Personal<br><span>Growth</span></h3>
             <img class="value-icon" src="assets/images/value-personal.webp" alt="" loading="lazy">
           </li>
           <li class="values-tile">
-            <h3><strong>Service</strong></h3>
+            <h3>Service</h3>
             <img class="value-icon" src="assets/images/value-service.webp" alt="" loading="lazy">
           </li>
           <li class="values-tile">
-            <h3><strong>Spiritual</strong><br>Awareness</h3>
+            <h3>Spiritual<br><span>Awareness</span></h3>
             <img class="value-icon" src="assets/images/value-spiritual.webp" alt="" loading="lazy">
           </li>
         </ul>
@@ -147,45 +123,48 @@
       <div class="container member-grid">
         <div class="member-grid__intro">
           <h2 id="members-heading">A Few Good Men…</h2>
-          <p>Viking brings together men of different ages and from different backgrounds. Spending time with people from all walks of life is an enduring aspect of Freemasonry. Here are some of our past and current members.</p>
+          <p>Viking is comprised of an eclectic mix of men from different backgrounds. Exposure to different sorts of people from all walks of life &amp; of different ages is one of the enduring aspects of Freemasonry — this gives you a richer perspective on life. Some of our past and current members are shown here.</p>
         </div>
         <article class="member-card">
           <img src="assets/images/john-mactaggart.webp" alt="" loading="lazy">
-          <div class="member-card__copy">
+          <div class="member-card__copy body-copy">
             <h3>John Mactaggart</h3>
-            <p>One of the founders of Viking Lodge.</p>
+            <p>John was a director of the famous firm “Mactaggarts” as well as the giant retailer Alan Stark Ltd. He was one of the founders of Viking Lodge.</p>
           </div>
         </article>
         <article class="member-card">
           <img src="assets/images/walter-burnett.webp" alt="" loading="lazy">
-          <div class="member-card__copy">
+          <div class="member-card__copy body-copy">
             <h3>Sir Walter Burnett</h3>
-            <p>Knighted for his community service.</p>
+            <p>Sir Walter was knighted for his community service. He was one of our most distinguished members.</p>
           </div>
         </article>
         <article class="member-card">
           <img src="assets/images/franklin-morgan.webp" alt="" loading="lazy">
-          <div class="member-card__copy">
+          <div class="member-card__copy body-copy">
             <h3>Franklin Morgan</h3>
+            <p>Franklin was a director of the famous firm “Morgans” as well as the giant retailer Alan Stark Ltd.</p>
           </div>
         </article>
         <article class="member-card">
           <img src="assets/images/alfonso-nicholson.webp" alt="" loading="lazy">
-          <div class="member-card__copy">
+          <div class="member-card__copy body-copy">
             <h3>Alfonso Nicholson</h3>
+            <p>Alfonso was a director of the firm “MNicholsons” as well as the giant retailer Troeger Ltd.</p>
           </div>
         </article>
         <article class="member-card">
           <img src="assets/images/ian-hart.webp" alt="" loading="lazy">
-          <div class="member-card__copy">
+          <div class="member-card__copy body-copy">
             <h3>Ian Hart</h3>
+            <p>Ian Hart is currently our oldest member, having recently turned 101.</p>
           </div>
         </article>
         <article class="member-card">
           <img src="assets/images/peter-troeger.webp" alt="" loading="lazy">
-          <div class="member-card__copy">
+          <div class="member-card__copy body-copy">
             <h3>Peter Troeger</h3>
-            <p>Churchie old boy and Viking Lodge member since 2007.</p>
+            <p>Peter is a retired SAP consultant and Churchie old boy. He joined Viking in 2007 and became Grand Director of Ceremonies.</p>
           </div>
         </article>
       </div>
@@ -233,8 +212,19 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <p>Viking Lodge No. 394</p>
-      <a href="#top">Back to top</a>
+      <div>
+        <h2>For the night cometh,<br>when no work can be done…</h2>
+        <h3>Viking Lodge</h3>
+        <p>Viking Lodge meets on the fourth Thursday in the month, excepting December. We practise on the third Thursday in the month.</p>
+        <a href="#contact">Contact the Viking Lodge Secretary →</a>
+      </div>
+      <nav aria-label="Footer">
+        <a href="./"><img src="assets/images/brand.svg" width="293" height="74" alt="Viking Lodge No. 394 home"></a>
+        <a href="./">Home</a>
+        <a href="#why-viking" aria-current="page">Why Viking?</a>
+        <a href="#contact">Contact</a>
+        <a href="#top">Back to top</a>
+      </nav>
     </div>
   </footer>
 </body>

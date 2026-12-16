@@ -1,0 +1,164 @@
+.why-hero img { width: 100%; }
+.intro { background: var(--members-blue); padding-block: clamp(1rem, 2.3vw, 2rem) var(--section-space); }
+.intro h1 { font-size: clamp(1.6rem, 3vw, 2.5rem); }
+.intro .body-copy, .member-card { --body-colour: var(--ink); }
+#history {
+  background: none;
+  padding: 0;
+  border: 0;
+  text-align: left;
+  color: #045ca8;
+  font: 400 clamp(1rem, 1.5vw, 1.25rem)/1.5 var(--font-display);
+  cursor: pointer;
+}
+#history img { width: 100%; margin-bottom: .7rem; }
+#history:hover { text-decoration: underline; }
+#history span {
+  float: right;
+  border: 2px solid;
+  border-radius: 50%;
+  color: var(--ink);
+  text-align: center;
+  width: 1.55em;
+  line-height: 1.4;
+}
+.ian-banner h2, .luis-banner h2 { text-transform: uppercase; }
+.member-card__copy h3 { margin-bottom: .4rem; }
+@media (max-width: 50rem) {
+  #history span { float: none; color: inherit; border: none; }
+  .image-banner { min-height: 58.5vw; padding-block: 1.15rem; }
+  .intro .lead { max-width: none; margin-bottom: .35em; }
+}
+@media (width < 600px) {
+  .member-grid { grid-template-columns: 1fr; }
+  .member-card__copy { padding: 1rem; }
+  .member-card__copy h3 { font-size: 1.25rem; }
+}
+
+html:has(#presentation[open]) { overflow: hidden; }
+#presentation {
+  width: min(100vw, 177.7778dvh);
+  aspect-ratio: 16 / 9;
+  max-width: none;
+  max-height: none;
+  padding: 0;
+  border: none;
+  overflow: hidden;
+  color: white;
+  background: var(--navy);
+}
+#presentation::backdrop { background: rgb(0 0 0 / 90%); }
+#presentation img { position: absolute; width: 100%; height: 100%; }
+#presentation button {
+  padding: 0;
+  border: none;
+  color: white;
+  background: transparent;
+  cursor: pointer;
+}
+#presentation .dismiss {
+  position: absolute;
+  top: 1%;
+  right: 1%;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: rgb(0 0 0 / 45%);
+  font: 32px/1 Arial,sans-serif;
+}
+#presentation :focus-visible { outline: 2px solid var(--gold); outline-offset: -2px; }
+.dots {
+  position: absolute;
+  bottom: 10%;
+  left: 50%;
+  transform: translate(-50%, 50%);
+  width: min(312px, 100%);
+  display: flex;
+}
+.dots button { flex: 1; height: 44px; display: grid; place-items: center; }
+.dots button::before {
+  content: "";
+  width: 8px;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: currentColor;
+  opacity: .5;
+  box-shadow: 0 0 3px #333;
+}
+.dots button:is([aria-current=true], :hover)::before { opacity: 1; }
+.step {
+  display: grid;
+  place-items: center;
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: clamp(44px, 6vw, 88px);
+  height: max(44px, 10%);
+}
+.next { right: 0; }
+.step::before {
+  content: "";
+  width: clamp(16px, 2vw, 32px);
+  aspect-ratio: 1;
+  border: solid #d3d3df;
+  border-width: 2px 2px 0 0;
+  transform: rotate(45deg);
+  filter: drop-shadow(0 0 1px #444);
+}
+.prev::before { transform: rotate(-135deg); }
+
+.count { position: absolute; width: 1px; height: 1px; overflow: hidden; }
+#presentation a { position: absolute; inset: 42% 11% 44% 51%; }
+@media (orientation: portrait) {
+  #presentation { width: min(100vw, 46.2085dvh); aspect-ratio: 390 / 844; }
+  .dots { display: none; }
+  .step { top: 38.2%; width: max(44px, 16%); height: 10%; }
+  .step::before { width: 50%; }
+  .count {
+    bottom: 0;
+    width: 100%;
+    height: 6.2%;
+    display: grid;
+    place-items: center;
+    background: rgb(9 7 89 / 75%);
+    word-spacing: .5em;
+  }
+  #presentation a { inset: 75% 15% 16% 3%; }
+}
+
+.site-footer {
+  border-top: 3px solid var(--gold);
+  background: #000;
+  padding-block: var(--section-space);
+}
+.footer-inner { align-items: start; row-gap: 2rem; }
+.footer-inner > div { max-width: 40rem; }
+.footer-inner h2 { color: #ffdf00; }
+.footer-inner p { max-width: 48ch; margin-bottom: 1rem; }
+.footer-inner nav { display: grid; justify-items: start; color: var(--gold); }
+.footer-inner nav img { margin-bottom: 1rem; height: auto; }
+.footer-inner a { text-decoration: none; }
+.footer-inner a:hover { text-decoration: underline; }
+
+.values-tile {
+  position: relative;
+  container-type: inline-size;
+  padding: 8%;
+  gap: 0;
+}
+.values-tile::before {
+  content: "";
+  position: absolute;
+  inset: 8% 8% auto auto;
+  width: 17%;
+  aspect-ratio: 1;
+  background: url("../assets/images/values-compass.svg") center / contain no-repeat;
+}
+.values-tile h3 {
+  font-size: 10.3cqi;
+  line-height: 1.08;
+  min-height: 2.16em;
+  font-weight: 500;
+}
+.values-tile h3 span { font-weight: 300; }
+.values-tile .value-icon { min-height: 0; object-fit: contain; }
