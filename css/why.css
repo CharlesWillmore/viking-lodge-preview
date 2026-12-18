@@ -1,4 +1,15 @@
-.why-hero img { width: 100%; }
+.why-hero__frame { display: block; }
+
+@media (width > 50rem) {
+  .why-hero { background: #3b4538 url("../assets/images/hero.webp") 15% center / cover no-repeat; }
+  .why-hero img { width: auto; }
+}
+
+@media (max-width: 50rem) {
+  .why-hero__frame { width: 100%; }
+  .why-hero img { object-position: 32% center; }
+}
+
 .intro { background: var(--members-blue); padding-block: clamp(1rem, 2.3vw, 2rem) var(--section-space); }
 .intro h1 { font-size: clamp(1.6rem, 3vw, 2.5rem); }
 .intro .body-copy, .member-card { --body-colour: var(--ink); }
@@ -158,20 +169,6 @@ html:has(#presentation[open]) { overflow: hidden; }
   }
   #presentation a { inset: 75% 15% 16% 3%; }
 }
-
-.site-footer {
-  border-top: 3px solid var(--gold);
-  background: #000;
-  padding-block: var(--section-space);
-}
-.footer-inner { align-items: start; row-gap: 2rem; }
-.footer-inner > div { max-width: 40rem; }
-.footer-inner h2 { color: #ffdf00; }
-.footer-inner p { max-width: 48ch; margin-bottom: 1rem; }
-.footer-inner nav { display: grid; justify-items: start; color: var(--gold); }
-.footer-inner nav img { margin-bottom: 1rem; height: auto; }
-.footer-inner a { text-decoration: none; }
-.footer-inner a:hover { text-decoration: underline; }
 
 .values-tile {
   position: relative;

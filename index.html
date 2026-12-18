@@ -7,14 +7,14 @@
   <meta name="description" content="Viking Lodge No. 394 in Brisbane.">
   <title>Home | Viking Lodge No. 394</title>
   <link rel="stylesheet" href="css/tokens.css?v=3">
-  <link rel="stylesheet" href="css/site.css?v=18">
+  <link rel="stylesheet" href="css/site.css?v=22">
   <script src="js/site.js?v=14" defer></script>
 </head>
 <body id="top">
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
     <div class="container header-inner">
-      <a class="brand" href="./">
+      <a class="brand" href="index.html">
         <img src="assets/images/brand.svg" width="293" height="74" alt="Viking Lodge No. 394 home">
       </a>
       <button class="menu-toggle" id="menu-toggle" type="button" aria-controls="site-nav"
@@ -29,9 +29,9 @@
       </button>
       <nav class="site-nav" id="site-nav" aria-label="Main navigation">
         <ul>
-          <li><a href="./" aria-current="page"><span class="site-nav__label">Home</span></a></li>
+          <li><a href="index.html" aria-current="page"><span class="site-nav__label">Home</span></a></li>
           <li><a href="why-viking.html"><span class="site-nav__label">Why Viking?</span></a></li>
-          <li><span class="site-nav__pending" role="link" aria-disabled="true"><span class="site-nav__label">Freemasonry</span></span></li>
+          <li><a href="freemasonry.html"><span class="site-nav__label">Freemasonry</span></a></li>
           <li><span class="site-nav__pending" role="link" aria-disabled="true"><span class="site-nav__label">What’s on</span></span></li>
           <li><span class="site-nav__pending" role="link" aria-disabled="true"><span class="site-nav__label">Articles</span></span></li>
           <li><span class="site-nav__pending" role="link" aria-disabled="true"><span class="site-nav__label">FAQs</span></span></li>
@@ -83,8 +83,16 @@
             </svg>
           </button>
           <span class="home-hero__degree" aria-hidden="true">II</span>
-          <p>This comes from the second degree, where the candidate is advised:</p>
-          <p><em>To Steer the bark of this life over the seas of passion, without quitting the helm of rectitude, is the highest perfection to which human nature can attain; and as the builder raises his column by the level and perpendicular; so every Freemason ought to conduct himself towards the world; to observe a due medium between avarice and profusion; to hold the scales of justice with equal poise; to make his passions and prejudices coincide with the just line of his conduct; and in all his pursuits to have eternity in view.</em></p>
+          <p>This comes from the second degree, where the candidate <span class="home-hero__quote-phrase">is advised:</span></p>
+          <p><em>To Steer the bark of this life over the seas of passion, without quitting the helm of rectitude,
+            <span class="home-hero__quote-phrase">is the</span> highest perfection
+            <span class="home-hero__quote-phrase">to which</span> human nature can attain; and as the builder raises his column by the level and perpendicular;
+            <span class="home-hero__quote-phrase">so every</span> Freemason ought
+            <span class="home-hero__quote-phrase">to conduct</span> himself towards the world;
+            <span class="home-hero__quote-phrase">to observe</span> a due medium between avarice and profusion;
+            <span class="home-hero__quote-phrase">to hold</span> the scales of justice with equal poise;
+            <span class="home-hero__quote-phrase">to make</span> his passions and prejudices coincide with the just line of his conduct; and in all his pursuits
+            <span class="home-hero__quote-phrase">to have</span> eternity in view.</em></p>
         </aside>
       </div>
     </section>
@@ -93,7 +101,7 @@
         <img class="home-tile__media" src="assets/images/churchie-module.webp" width="1600" height="1600" alt="" loading="lazy">
         <h2 class="home-tile__title">Why<br> Viking?</h2>
       </a>
-      <article class="home-tile home-tile--freemasonry">
+      <a class="home-tile home-tile--freemasonry" href="freemasonry.html">
         <picture>
           <source srcset="assets/video/what-is-freemasonry-mobile-600x600-poster.webp" media="(width < 600px)">
           <source srcset="assets/video/what-is-freemasonry-tablet-800x800-poster.webp" media="(width <= 1024px)">
@@ -104,7 +112,7 @@
           data-tablet="assets/video/what-is-freemasonry-tablet-800x800.mp4"
           data-desktop="assets/video/what-is-freemasonry-desktop-1200x1200.mp4"></video>
         <h2 class="home-tile__title">What is<br> Freemasonry?</h2>
-      </article>
+      </a>
     </section>
     <section class="home-feature" aria-labelledby="fibonacci-heading">
       <img class="home-feature__media" src="assets/video/sunflower-quarter-poster.webp" width="1280" height="720"
@@ -203,19 +211,30 @@
       <div class="home-footer__details">
         <h3>Viking Lodge</h3>
         <p>Viking Lodge meets on the fourth Thursday in the month, excepting December. We practice on the third Thursday in the month.</p>
-        <a class="home-footer__contact" href="why-viking.html#contact">Contact <span class="home-footer__desktop-copy">the </span>Viking Lodge Secretary <span aria-hidden="true">→</span></a>
-        <p class="home-footer__login"><span role="link" aria-disabled="true">Member Login <span aria-hidden="true">→</span></span></p>
+        <a class="home-footer__contact" href="why-viking.html#contact">Contact <span class="home-footer__desktop-copy">the </span>Viking Lodge
+          <span class="home-footer__contact-end">Secretary<svg class="home-footer__icon" width="38" height="24" viewBox="0 0 38 24"
+            fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+            <path class="home-footer__arrow-shaft" d="M5 12h28" vector-effect="non-scaling-stroke"/>
+            <path class="home-footer__arrow-tip" d="m26 5 7 7-7 7" vector-effect="non-scaling-stroke"/>
+          </svg></span></a>
+        <p class="home-footer__login"><span role="link" aria-disabled="true">Member Login<svg class="home-footer__icon" width="24" height="24" viewBox="0 0 24 24"
+          fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+          <path d="M5 12h14m-7-7 7 7-7 7"/>
+        </svg></span></p>
       </div>
       <nav class="home-footer__nav" aria-label="Footer navigation">
         <ul>
           <li><a href="#top" aria-current="page">Home</a></li>
           <li><a href="why-viking.html">Why Viking?</a></li>
-          <li><span role="link" aria-disabled="true">Freemasonry</span></li>
+          <li><a href="freemasonry.html">Freemasonry</a></li>
           <li><span role="link" aria-disabled="true">What’s on</span></li>
           <li><span role="link" aria-disabled="true">Articles</span></li>
           <li><span role="link" aria-disabled="true">FAQs</span></li>
           <li><a href="why-viking.html#contact">Contact</a></li>
         </ul>
+        <a class="home-footer__back-top" href="#top">back to top<svg class="home-footer__icon" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+          <path d="M5 12l7-7 7 7m-7-7v14" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+        </svg></a>
       </nav>
       <ul class="home-footer__social" aria-label="Social media">
         <li>

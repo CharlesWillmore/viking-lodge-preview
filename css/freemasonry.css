@@ -1,0 +1,251 @@
+.freemasonry-hero { background: #d7d0c8; }
+
+.freemasonry-hero img {
+  /* Keep the top and base of the frieze visible on ultrawide screens. */
+  max-inline-size: calc(var(--page-banner-height) * 2560 / 739);
+  margin-inline: auto;
+}
+
+.freemasonry-overview {
+  padding-block: clamp(2rem, 4.7vw, 4rem) clamp(2rem, 2.8vw, 2.375rem);
+}
+
+.freemasonry-intro h1,
+.freemasonry-intro .lead {
+  font-size: clamp(1.875rem, 2.8vw, 2.375rem);
+  line-height: 1.16;
+  text-wrap: initial;
+}
+
+.freemasonry-intro__break { display: none; }
+
+.freemasonry-intro h1 { margin-block-end: 0; }
+
+.freemasonry-intro .lead {
+  max-inline-size: 25ch;
+  margin-block-end: clamp(1.5rem, 3.1vw, 2.5rem);
+  color: var(--ink);
+}
+
+.freemasonry-overview .body-copy > p:not(.lead),
+.freemasonry-reasons .body-copy > p { color: var(--ink); }
+
+.working-tools {
+  --tools-inset: clamp(1rem, 5.35cqi, 2rem);
+  position: relative;
+  container-type: inline-size;
+  width: 100%;
+  max-inline-size: 37.5rem;
+  aspect-ratio: 1;
+  background: var(--values-blue);
+  color: var(--navy);
+}
+
+.working-tools__overview,
+.working-tools__panel {
+  position: absolute;
+  inset: 0;
+}
+
+.working-tools__overview {
+  display: flex;
+  flex-direction: column;
+  padding: var(--tools-inset);
+}
+
+.working-tools h2,
+.working-tools h3 {
+  margin: 0 0 0.55em;
+  color: var(--navy);
+  font: 500 clamp(1.375rem, 5.35cqi, 2rem)/1.14 var(--font-prose);
+  text-wrap: initial;
+}
+
+.working-tools__intro,
+.freemasonry-reasons__intro {
+  margin: 0;
+  color: var(--ink);
+  font-family: var(--font-display);
+  font-size: clamp(0.9375rem, 3.34cqi, 1.25rem);
+  line-height: 1.6;
+  word-spacing: var(--heading-word-spacing);
+}
+
+.working-tools__choices {
+  display: grid;
+  grid-auto-rows: 1fr;
+  flex: 1;
+  margin: clamp(0.75rem, 3.4cqi, 1.25rem) 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.working-tools__trigger,
+.working-tools__close {
+  padding: 0;
+  border: 0;
+  color: inherit;
+  background: transparent;
+  cursor: pointer;
+}
+
+.working-tools__trigger {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 2.75rem minmax(0, 1.8fr);
+  align-items: center;
+  column-gap: clamp(0.5rem, 4.6cqi, 1.75rem);
+  width: 100%;
+  height: 100%;
+  min-height: 2.75rem;
+  font-size: clamp(0.875rem, 3.34cqi, 1.25rem);
+  font-weight: 500;
+  line-height: 1.15;
+  text-align: start;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.working-tools__trigger img {
+  width: 100%;
+  height: auto;
+}
+
+.working-tools__compass { display: block; color: #3a397a; }
+
+.working-tools__trigger:hover .working-tools__compass,
+.working-tools__close:hover .working-tools__compass { color: var(--navy); }
+
+.working-tools__trigger:hover span { text-decoration: underline; }
+
+.working-tools__panel {
+  z-index: 1;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  max-height: none;
+  margin: 0;
+  padding: clamp(0.75rem, 4cqi, 1.5rem);
+  overflow: auto;
+  border: clamp(0.375rem, 1.4cqi, 0.5rem) solid var(--gold);
+  color: var(--ink);
+  background: var(--callout-grey);
+}
+
+.working-tools__panel-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  min-height: clamp(2.75rem, 11cqi, 4.125rem);
+  margin-block-end: clamp(0.75rem, 5.8cqi, 2.125rem);
+}
+
+.working-tools__panel-top img { width: 50%; height: auto; }
+.working-tools__close { display: block; border-radius: 50%; }
+
+.working-tools__close:focus-visible {
+  outline: none;
+  background: var(--navy);
+}
+
+.working-tools__close:focus-visible .working-tools__compass { color: var(--paper); }
+
+@media (forced-colors: active) {
+  .working-tools__close:focus-visible { outline: 2px solid Highlight; outline-offset: -2px; }
+}
+
+.working-tools__panel h3 { margin-block-end: clamp(0.5rem, 3.8cqi, 1.375rem); }
+
+.working-tools__articles {
+  margin: clamp(0.75rem, 3.3cqi, 1.25rem) 0 0;
+  padding: 0;
+  font: 400 clamp(0.875rem, 2.67cqi, 1rem)/1.5 var(--font-prose);
+  list-style-position: inside;
+}
+
+.working-tools__articles li + li { margin-block-start: clamp(0.5rem, 3cqi, 1.125rem); }
+.working-tools__articles li::marker { font-weight: 700; }
+.working-tools__articles a { text-decoration: none; }
+.working-tools__articles a:hover strong,
+.working-tools__articles a:focus-visible strong { text-decoration: underline; }
+.working-tools__articles a span { margin-inline-start: 0.25em; }
+
+.freemasonry-reasons {
+  padding-block: clamp(2rem, 2.6vw, 2.25rem) var(--section-space);
+  border-block-start: 2px solid #22206a;
+  background: var(--values-blue);
+}
+
+.freemasonry-reasons h2 {
+  margin-block-end: 0.5em;
+  font-size: var(--section-heading-size);
+  text-wrap: initial;
+}
+
+.freemasonry-reasons__intro {
+  max-inline-size: 37.5rem;
+  font-size: clamp(1rem, 1.5vw, 1.25rem);
+}
+
+.freemasonry-reasons__grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  column-gap: clamp(1rem, 2.6vw, 2.25rem);
+  margin-block-start: clamp(1.5rem, 3.3vw, 2.75rem);
+}
+
+.freemasonry-reasons__grid img {
+  width: 100%;
+  height: auto;
+  margin-block-end: clamp(1rem, 2.25vw, 2rem);
+  border: 4px solid #22206a;
+  border-radius: 50%;
+}
+
+.freemasonry-reasons__grid h3 {
+  margin-block-end: 0.375em;
+  font: 750 clamp(1.125rem, 1.75vw, 1.5rem)/1.2 var(--font-prose);
+  text-wrap: initial;
+}
+
+@media (width >= 64rem) {
+  .freemasonry-intro__break { display: initial; }
+}
+
+@media (width >= 37.5rem) {
+  @container (width < 32rem) {
+    .working-tools__panel { padding: clamp(0.75rem, 3cqi, 1.25rem); }
+    .working-tools__panel-top { margin-block-end: 0.75rem; }
+    .working-tools__panel h3 { margin-block-end: 0.5rem; }
+    .working-tools__panel .working-tools__intro { line-height: 1.45; }
+    .working-tools__articles { margin-block-start: 0.75rem; line-height: 1.4; }
+    .working-tools__articles li + li { margin-block-start: 0.5rem; }
+  }
+}
+
+@media (max-width: 56rem) {
+  .freemasonry-overview { grid-template-columns: minmax(0, 1fr); }
+  .freemasonry-intro .lead { max-inline-size: 32ch; }
+  .working-tools { justify-self: center; }
+}
+
+@media (max-width: 50rem) {
+  .freemasonry-hero img { object-position: 40% center; }
+}
+
+@media (width < 37.5rem) {
+  .working-tools {
+    aspect-ratio: 4 / 5;
+    min-block-size: 37rem;
+  }
+
+  .working-tools__intro { font-size: 1rem; }
+  .working-tools__articles { font-size: 0.9375rem; }
+  .working-tools__panel-top img { width: 58%; }
+
+  .freemasonry-reasons__grid {
+    grid-template-columns: minmax(0, 1fr);
+    row-gap: 2rem;
+  }
+
+  .freemasonry-reasons__grid img { max-width: 20rem; }
+}

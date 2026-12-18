@@ -7,16 +7,16 @@
   <meta name="description" content="Discover the history, values and members of Viking Lodge No. 394 in Brisbane.">
   <title>Why Viking? | Viking Lodge No. 394</title>
   <link rel="stylesheet" href="css/tokens.css?v=3">
-  <link rel="stylesheet" href="css/site.css?v=18">
-  <script src="js/site.js?v=14" defer></script>
-  <link rel="stylesheet" href="css/why.css?v=4">
+  <link rel="stylesheet" href="css/site.css?v=22">
+  <script src="js/site.js?v=11" defer></script>
+  <link rel="stylesheet" href="css/why.css?v=7">
   <script src="js/history.js" defer></script>
 </head>
 <body id="top">
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
     <div class="container header-inner">
-      <a class="brand" href="./">
+      <a class="brand" href="index.html">
         <img src="assets/images/brand.svg" width="293" height="74" alt="Viking Lodge No. 394 home">
       </a>
       <button class="menu-toggle" id="menu-toggle" type="button" aria-controls="site-nav"
@@ -31,9 +31,9 @@
       </button>
       <nav class="site-nav" id="site-nav" aria-label="Main navigation">
         <ul>
-          <li><a href="./"><span class="site-nav__label">Home</span></a></li>
+          <li><a href="index.html"><span class="site-nav__label">Home</span></a></li>
           <li><a href="why-viking.html" aria-current="page"><span class="site-nav__label">Why Viking?</span></a></li>
-          <li><span class="site-nav__pending" role="link" aria-disabled="true"><span class="site-nav__label">Freemasonry</span></span></li>
+          <li><a href="freemasonry.html"><span class="site-nav__label">Freemasonry</span></a></li>
           <li><span class="site-nav__pending" role="link" aria-disabled="true"><span class="site-nav__label">What’s on</span></span></li>
           <li><span class="site-nav__pending" role="link" aria-disabled="true"><span class="site-nav__label">Articles</span></span></li>
           <li><span class="site-nav__pending" role="link" aria-disabled="true"><span class="site-nav__label">FAQs</span></span></li>
@@ -44,10 +44,12 @@
   </header>
 
   <main id="main">
-    <picture class="why-hero">
-      <source media="(max-width: 50rem)" srcset="assets/history/small.webp">
-      <img src="assets/history/hero.webp" alt="St Magnus in a red cloak against a stone wall">
-    </picture>
+    <div class="why-hero">
+      <picture class="container why-hero__frame">
+        <source media="(width > 50rem)" srcset="assets/history/hero-statue.webp">
+        <img class="page-banner" src="assets/history/small.webp" alt="St Magnus in a red cloak against a stone wall" fetchpriority="high">
+      </picture>
+    </div>
 
     <section class="section intro" id="why-viking" aria-labelledby="why-heading">
       <div class="container two-column">
@@ -223,21 +225,62 @@
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="container footer-inner">
-      <div>
-        <h2>For the night cometh,<br>when no work can be done…</h2>
+  <footer class="home-footer">
+    <div class="container home-footer__inner">
+      <h2 class="home-footer__quote">
+        <span class="home-footer__desktop-copy">For</span><span class="home-footer__mobile-copy">…for</span> the night cometh,<br>
+        when no work can be done…
+      </h2>
+      <a class="home-footer__brand" href="index.html">
+        <img src="assets/images/brand.svg" width="293" height="74" alt="Viking Lodge No. 394 home" loading="lazy">
+      </a>
+      <div class="home-footer__details">
         <h3>Viking Lodge</h3>
-        <p>Viking Lodge meets on the fourth Thursday in the month, excepting December. We practise on the third Thursday in the month.</p>
-        <a href="#contact">Contact the Viking Lodge Secretary →</a>
+        <p>Viking Lodge meets on the fourth Thursday in the month, excepting December. We practice on the third Thursday in the month.</p>
+        <a class="home-footer__contact" href="#contact">Contact <span class="home-footer__desktop-copy">the </span>Viking Lodge
+          <span class="home-footer__contact-end">Secretary<svg class="home-footer__icon" width="38" height="24" viewBox="0 0 38 24"
+            fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+            <path class="home-footer__arrow-shaft" d="M5 12h28" vector-effect="non-scaling-stroke"/>
+            <path class="home-footer__arrow-tip" d="m26 5 7 7-7 7" vector-effect="non-scaling-stroke"/>
+          </svg></span></a>
+        <p class="home-footer__login"><span role="link" aria-disabled="true">Member Login<svg class="home-footer__icon" width="24" height="24" viewBox="0 0 24 24"
+          fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+          <path d="M5 12h14m-7-7 7 7-7 7"/>
+        </svg></span></p>
       </div>
-      <nav aria-label="Footer">
-        <a href="./"><img src="assets/images/brand.svg" width="293" height="74" alt="Viking Lodge No. 394 home"></a>
-        <a href="./">Home</a>
-        <a href="#why-viking" aria-current="page">Why Viking?</a>
-        <a href="#contact">Contact</a>
-        <a href="#top">Back to top</a>
+      <nav class="home-footer__nav" aria-label="Footer navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="#why-viking" aria-current="page">Why Viking?</a></li>
+          <li><a href="freemasonry.html">Freemasonry</a></li>
+          <li><span role="link" aria-disabled="true">What’s on</span></li>
+          <li><span role="link" aria-disabled="true">Articles</span></li>
+          <li><span role="link" aria-disabled="true">FAQs</span></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <a class="home-footer__back-top" href="#top">back to top<svg class="home-footer__icon" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+          <path d="M5 12l7-7 7 7m-7-7v14" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+        </svg></a>
       </nav>
+      <ul class="home-footer__social" aria-label="Social media">
+        <li>
+          <span role="link" aria-label="Facebook" aria-disabled="true">
+            <svg viewBox="0 0 48 48" width="48" height="48" aria-hidden="true" focusable="false">
+              <rect x="0.75" y="0.75" width="46.5" height="46.5" fill="none" stroke="currentColor" stroke-width="1.5"/>
+              <path fill="currentColor" transform="translate(9 9) scale(1.25)" d="M14 24V13h3.7l.55-4.3H14V5.95c0-1.25.35-2.1 2.15-2.1h2.3V0.01C18.05-.04 16.7 0 15.1 0 11.75 0 9.45 2.05 9.45 5.82V8.7H5.75V13h3.7v11z"/>
+            </svg>
+          </span>
+        </li>
+        <li>
+          <span role="link" aria-label="LinkedIn" aria-disabled="true">
+            <svg viewBox="0 0 48 48" width="48" height="48" aria-hidden="true" focusable="false">
+              <rect x="0.75" y="0.75" width="46.5" height="46.5" fill="none" stroke="currentColor" stroke-width="1.5"/>
+              <path fill="currentColor" transform="translate(11 11) scale(1.0833333)" d="M5.37 24H.39V7.98h4.98V24zM2.88 5.79A2.89 2.89 0 1 1 2.88.01a2.89 2.89 0 0 1 0 5.78zM24 24h-4.97v-7.79c0-1.86-.04-4.25-2.59-4.25-2.6 0-3 2.03-3 4.12V24H8.47V7.98h4.77v2.19h.07a5.23 5.23 0 0 1 4.71-2.59c5.04 0 5.98 3.32 5.98 7.64V24z"/>
+            </svg>
+          </span>
+        </li>
+      </ul>
+      <p class="home-footer__copyright">Viking Lodge 2026</p>
     </div>
   </footer>
 </body>
