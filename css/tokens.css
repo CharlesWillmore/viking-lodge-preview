@@ -47,6 +47,9 @@
   --heading-tracking: normal;
   --title-size: clamp(2.25rem, 3.3vw, 3.25rem);
   --section-heading-size: clamp(1.625rem, 2.55vw, 2.25rem);
+  --banner-heading-size: clamp(1.2rem, 2.35vw, 2.25rem);
+  --banner-heading-leading: 1.2;
+  --values-heading-leading: 1.08;
   --body-size: 1rem;
   --body-weight: 460;
   --body-leading: 1.625;
@@ -59,5 +62,6 @@
   --content-width: 78rem;
   --page-gutter: clamp(1.25rem, 4.2vw, 3.625rem);
   --column-gap: clamp(1.5rem, 3.5vw, 3rem);
+  --values-tile-gap: clamp(0.65rem, 1.6vw, 1.5rem);
   --section-space: clamp(3rem, 5.2vw, 5rem);
 }

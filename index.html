@@ -6,9 +6,9 @@
   <meta name="robots" content="noindex">
   <meta name="description" content="Viking Lodge No. 394 in Brisbane.">
   <title>Home | Viking Lodge No. 394</title>
-  <link rel="stylesheet" href="css/tokens.css">
-  <link rel="stylesheet" href="css/site.css?v=16">
-  <script src="js/site.js?v=12" defer></script>
+  <link rel="stylesheet" href="css/tokens.css?v=3">
+  <link rel="stylesheet" href="css/site.css?v=18">
+  <script src="js/site.js?v=14" defer></script>
 </head>
 <body id="top">
   <a class="skip-link" href="#main">Skip to content</a>
@@ -46,19 +46,24 @@
       <picture class="home-hero__media" aria-hidden="true">
         <source srcset="assets/video/home-waves-mobile-1080x1350-poster.webp" media="(width < 600px)">
         <source srcset="assets/video/home-waves-tablet-1440x1080-poster.webp" media="(600px <= width <= 1024px)">
-        <img src="assets/video/home-waves-desktop-1920x1080-poster.webp" alt="">
+        <img src="assets/video/home-waves-desktop-1920x1080-poster.webp" alt="" fetchpriority="high">
       </picture>
       <video class="home-hero__media home-hero__video" autoplay muted loop playsinline aria-hidden="true">
-        <source data-src="assets/video/home-waves-mobile-1080x1350.mp4" type="video/mp4">
+        <source data-src="assets/video/home-waves-mobile-1080x1350.mp4?v=3" type="video/mp4">
         <source data-src="assets/video/home-waves-mobile-1080x1350.webm" type="video/webm">
+        <source data-src="assets/video/home-waves-tablet-1440x1080.mp4?v=3" type="video/mp4">
         <source data-src="assets/video/home-waves-tablet-1440x1080.webm" type="video/webm">
-        <source data-src="assets/video/home-waves-tablet-1440x1080.mp4" type="video/mp4">
+        <source data-src="assets/video/home-waves-desktop-1920x1080.mp4?v=3" type="video/mp4">
         <source data-src="assets/video/home-waves-desktop-1920x1080.webm" type="video/webm">
-        <source data-src="assets/video/home-waves-desktop-1920x1080.mp4" type="video/mp4">
       </video>
       <div class="container two-column home-hero__inner">
         <div class="home-hero__intro">
-          <h1 id="home-heading">To steer the bark<br>of this life<br><strong>without quitting<br>the helm<br>of rectitude</strong>…</h1>
+          <h1 id="home-heading">
+            To <strong>steer the bark<br class="home-hero__quote-break">
+            of this life</strong> over the seas<br class="home-hero__quote-break">
+            of passion, <strong>without quitting the helm of rectitude</strong> is the highest
+            perfection to which human nature can attain...
+          </h1>
           <button class="home-hero__compass" type="button" aria-expanded="false"
             aria-controls="home-hero-info" aria-label="About the quotation">
             <svg viewBox="0 0 44 44" width="44" height="44" aria-hidden="true">
@@ -94,13 +99,144 @@
           <source srcset="assets/video/what-is-freemasonry-tablet-800x800-poster.webp" media="(width <= 1024px)">
           <img class="home-tile__media" src="assets/video/what-is-freemasonry-desktop-1200x1200-poster.webp" width="1200" height="1200" alt="" loading="lazy">
         </picture>
-        <video class="home-tile__media home-tile__video" muted loop playsinline preload="none" aria-hidden="true"
+        <video class="home-tile__media home-preview-video" muted loop playsinline preload="none" aria-hidden="true"
           data-mobile="assets/video/what-is-freemasonry-mobile-600x600.mp4"
           data-tablet="assets/video/what-is-freemasonry-tablet-800x800.mp4"
           data-desktop="assets/video/what-is-freemasonry-desktop-1200x1200.mp4"></video>
         <h2 class="home-tile__title">What is<br> Freemasonry?</h2>
       </article>
     </section>
+    <section class="home-feature" aria-labelledby="fibonacci-heading">
+      <img class="home-feature__media" src="assets/video/sunflower-quarter-poster.webp" width="1280" height="720"
+        alt="" loading="lazy" decoding="async">
+      <video class="home-feature__media home-preview-video" muted playsinline preload="none" aria-hidden="true"
+        data-src="assets/video/sunflower-quarter-eased.mp4"></video>
+      <div class="container home-feature__inner">
+        <h2 class="home-feature__title" id="fibonacci-heading">
+          <strong>The Fibonacci <span class="home-feature__sequence">Sequence</span></strong>
+          <span class="home-feature__subtitle">in Freemasonry</span>
+        </h2>
+        <p class="home-feature__label">Article</p>
+      </div>
+    </section>
+
+    <section class="container home-stories" aria-label="Lodge events, articles and member profiles">
+      <article class="home-tile home-story">
+        <img class="home-tile__media" src="assets/images/home-sausages.webp"
+          srcset="assets/images/home-sausages-480.webp 480w, assets/images/home-sausages.webp 1200w"
+          sizes="(width > 56rem) min(24rem, 28.2vw), 45vw" width="1200" height="1200" alt="" loading="lazy" decoding="async">
+        <div class="home-story__copy">
+          <h2 class="home-story__title">Next <strong>Breakfast</strong></h2>
+          <time datetime="2027-03-23">23.03.27</time>
+        </div>
+      </article>
+
+      <article class="home-tile home-story home-story--winding">
+        <img class="home-tile__media" src="assets/images/home-winding-staircase.webp"
+          srcset="assets/images/home-winding-staircase-480.webp 480w, assets/images/home-winding-staircase.webp 1200w"
+          sizes="(width > 56rem) min(24rem, 28.2vw), 45vw" width="1200" height="1200" alt="" loading="lazy" decoding="async">
+        <div class="home-story__copy">
+          <h2 class="home-story__title home-story__title--serif">The<br> Winding<br> Staircase</h2>
+        </div>
+      </article>
+
+      <article class="home-tile home-story home-story--installation">
+        <img class="home-tile__media" src="assets/images/home-installation.webp"
+          srcset="assets/images/home-installation-480.webp 480w, assets/images/home-installation.webp 1200w"
+          sizes="(width > 56rem) min(24rem, 28.2vw), 45vw" width="1200" height="1200" alt="" loading="lazy" decoding="async">
+        <div class="home-story__copy">
+          <h2 class="home-story__title">Annual <strong>Installation</strong></h2>
+          <time datetime="2027-08-26">26.08.27</time>
+        </div>
+      </article>
+
+      <article class="home-tile home-story">
+        <img class="home-tile__media" src="assets/images/home-education.webp"
+          srcset="assets/images/home-education-480.webp 480w, assets/images/home-education.webp 1200w"
+          sizes="(width > 56rem) min(24rem, 28.2vw), 45vw" width="1200" height="1200" alt="" loading="lazy" decoding="async">
+        <div class="home-story__copy">
+          <h2 class="home-story__title home-story__title--serif">The<br> Advantages<br> of Education</h2>
+        </div>
+      </article>
+
+      <a class="home-tile home-story home-story--profile" href="why-viking.html#ian-heading">
+        <img class="home-tile__media" src="assets/images/home-ian-tannahill.webp"
+          srcset="assets/images/home-ian-tannahill-480.webp 480w, assets/images/home-ian-tannahill.webp 1200w"
+          sizes="(width > 56rem) min(24rem, 28.2vw), 45vw" width="1200" height="1200" alt="" loading="lazy" decoding="async">
+        <div class="home-story__copy">
+          <h2 class="home-story__title">Member Profile <strong>Ian<br> Tannahill</strong></h2>
+        </div>
+      </a>
+
+      <article class="home-tile home-story">
+        <img class="home-tile__media" src="assets/images/home-slaughter-falls.webp"
+          srcset="assets/images/home-slaughter-falls-480.webp 480w, assets/images/home-slaughter-falls.webp 1200w"
+          sizes="(width > 56rem) min(24rem, 28.2vw), 45vw" width="1200" height="1200" alt="" loading="lazy" decoding="async">
+        <div class="home-story__copy">
+          <h2 class="home-story__title">Picnic <strong>Slaughter’s<br> Falls</strong></h2>
+          <time datetime="2027-05-07">07.05.27</time>
+        </div>
+      </article>
+    </section>
+
+    <section class="home-uglq" aria-labelledby="uglq-heading">
+      <picture>
+        <source media="(width < 600px)" srcset="assets/images/home-uglq-mobile.webp" width="768" height="387">
+        <img class="home-uglq__media" src="assets/images/home-uglq.webp" width="1600" height="680"
+          alt="" loading="lazy" decoding="async">
+      </picture>
+      <div class="container home-uglq__inner">
+        <h2 id="uglq-heading">The United Grand Lodge<br> <span>of Queensland</span></h2>
+      </div>
+    </section>
   </main>
+
+  <footer class="home-footer">
+    <div class="container home-footer__inner">
+      <h2 class="home-footer__quote">
+        <span class="home-footer__desktop-copy">For</span><span class="home-footer__mobile-copy">…for</span> the night cometh,<br>
+        when no work can be done…
+      </h2>
+      <a class="home-footer__brand" href="#top">
+        <img src="assets/images/brand.svg" width="293" height="74" alt="Viking Lodge No. 394 home" loading="lazy">
+      </a>
+      <div class="home-footer__details">
+        <h3>Viking Lodge</h3>
+        <p>Viking Lodge meets on the fourth Thursday in the month, excepting December. We practice on the third Thursday in the month.</p>
+        <a class="home-footer__contact" href="why-viking.html#contact">Contact <span class="home-footer__desktop-copy">the </span>Viking Lodge Secretary <span aria-hidden="true">→</span></a>
+        <p class="home-footer__login"><span role="link" aria-disabled="true">Member Login <span aria-hidden="true">→</span></span></p>
+      </div>
+      <nav class="home-footer__nav" aria-label="Footer navigation">
+        <ul>
+          <li><a href="#top" aria-current="page">Home</a></li>
+          <li><a href="why-viking.html">Why Viking?</a></li>
+          <li><span role="link" aria-disabled="true">Freemasonry</span></li>
+          <li><span role="link" aria-disabled="true">What’s on</span></li>
+          <li><span role="link" aria-disabled="true">Articles</span></li>
+          <li><span role="link" aria-disabled="true">FAQs</span></li>
+          <li><a href="why-viking.html#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <ul class="home-footer__social" aria-label="Social media">
+        <li>
+          <span role="link" aria-label="Facebook" aria-disabled="true">
+            <svg viewBox="0 0 48 48" width="48" height="48" aria-hidden="true" focusable="false">
+              <rect x="0.75" y="0.75" width="46.5" height="46.5" fill="none" stroke="currentColor" stroke-width="1.5"/>
+              <path fill="currentColor" transform="translate(9 9) scale(1.25)" d="M14 24V13h3.7l.55-4.3H14V5.95c0-1.25.35-2.1 2.15-2.1h2.3V0.01C18.05-.04 16.7 0 15.1 0 11.75 0 9.45 2.05 9.45 5.82V8.7H5.75V13h3.7v11z"/>
+            </svg>
+          </span>
+        </li>
+        <li>
+          <span role="link" aria-label="LinkedIn" aria-disabled="true">
+            <svg viewBox="0 0 48 48" width="48" height="48" aria-hidden="true" focusable="false">
+              <rect x="0.75" y="0.75" width="46.5" height="46.5" fill="none" stroke="currentColor" stroke-width="1.5"/>
+              <path fill="currentColor" transform="translate(11 11) scale(1.0833333)" d="M5.37 24H.39V7.98h4.98V24zM2.88 5.79A2.89 2.89 0 1 1 2.88.01a2.89 2.89 0 0 1 0 5.78zM24 24h-4.97v-7.79c0-1.86-.04-4.25-2.59-4.25-2.6 0-3 2.03-3 4.12V24H8.47V7.98h4.77v2.19h.07a5.23 5.23 0 0 1 4.71-2.59c5.04 0 5.98 3.32 5.98 7.64V24z"/>
+            </svg>
+          </span>
+        </li>
+      </ul>
+      <p class="home-footer__copyright">Viking Lodge 2026</p>
+    </div>
+  </footer>
 </body>
 </html>

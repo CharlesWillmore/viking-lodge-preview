@@ -3,6 +3,9 @@
 .intro h1 { font-size: clamp(1.6rem, 3vw, 2.5rem); }
 .intro .body-copy, .member-card { --body-colour: var(--ink); }
 #history {
+  display: grid;
+  grid-template-areas: "cover" "label";
+  gap: 0.7rem;
   background: none;
   padding: 0;
   border: 0;
@@ -11,21 +14,40 @@
   font: 400 clamp(1rem, 1.5vw, 1.25rem)/1.5 var(--font-display);
   cursor: pointer;
 }
-#history img { width: 100%; margin-bottom: .7rem; }
-#history:hover { text-decoration: underline; }
-#history span {
-  float: right;
-  border: 2px solid;
-  border-radius: 50%;
-  color: var(--ink);
-  text-align: center;
-  width: 1.55em;
-  line-height: 1.4;
+.history-trigger__label { grid-area: label; }
+#history:hover .history-trigger__label { text-decoration: underline; }
+.history-trigger__label-end { white-space: nowrap; }
+.history-trigger__arrow {
+  width: 0.95em;
+  height: auto;
+  vertical-align: -0.12em;
+}
+.history-trigger__cover { grid-area: cover; position: relative; }
+.history-trigger__cover img { width: 100%; height: auto; }
+.history-trigger__chevron {
+  position: absolute;
+  inset-block: 0;
+  inset-inline-end: clamp(0.85rem, 2.5vw, 1.75rem);
+  width: clamp(1.5rem, 3vw, 2.25rem);
+  height: auto;
+  margin-block: auto;
+  color: white;
+  filter: drop-shadow(0 1px 3px rgb(0 0 0 / 80%));
+  pointer-events: none;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .history-trigger__chevron { animation: history-chevron 2.8s ease-in-out infinite; }
+}
+@keyframes history-chevron {
+  0%, 100% { transform: translateX(0); }
+  43% { transform: translateX(0.4rem); }
+  51% { transform: translateX(0.19rem); }
+  59% { transform: translateX(0.3rem); }
 }
 .ian-banner h2, .luis-banner h2 { text-transform: uppercase; }
 .member-card__copy h3 { margin-bottom: .4rem; }
 @media (max-width: 50rem) {
-  #history span { float: none; color: inherit; border: none; }
+  #history { grid-template-areas: "label" "cover"; }
   .image-banner { min-height: 58.5vw; padding-block: 1.15rem; }
   .intro .lead { max-width: none; margin-bottom: .35em; }
 }
@@ -167,7 +189,7 @@ html:has(#presentation[open]) { overflow: hidden; }
 }
 .values-tile h3 {
   font-size: 10.3cqi;
-  line-height: 1.08;
+  line-height: var(--values-heading-leading);
   min-height: 2.16em;
   font-weight: 500;
 }

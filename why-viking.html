@@ -6,10 +6,10 @@
   <meta name="robots" content="noindex">
   <meta name="description" content="Discover the history, values and members of Viking Lodge No. 394 in Brisbane.">
   <title>Why Viking? | Viking Lodge No. 394</title>
-  <link rel="stylesheet" href="css/tokens.css">
-  <link rel="stylesheet" href="css/site.css?v=16">
-  <script src="js/site.js?v=12" defer></script>
-  <link rel="stylesheet" href="css/why.css?v=2">
+  <link rel="stylesheet" href="css/tokens.css?v=3">
+  <link rel="stylesheet" href="css/site.css?v=18">
+  <script src="js/site.js?v=14" defer></script>
+  <link rel="stylesheet" href="css/why.css?v=4">
   <script src="js/history.js" defer></script>
 </head>
 <body id="top">
@@ -57,9 +57,22 @@
           <p>There are many great Lodges on the register of the United Grand Lodge of Queensland — they all contain good men from a wide variety of backgrounds. So if you are considering joining a lodge, why choose Viking (Churchie’s masonic lodge)?</p>
           <p>It is partly answered by the lodge’s history and an appreciation of the extraordinarily talented men that have formed the lodge for more than seventy-five years.</p>
         </div>
-        <button id="history" aria-haspopup="dialog" aria-controls="presentation">
-          <img src="assets/history/cover.webp" alt="">
-          View brief Viking History <span aria-hidden="true">→</span>
+        <button id="history" type="button" aria-haspopup="dialog" aria-controls="presentation">
+          <span class="history-trigger__label">
+            View brief Viking <span class="history-trigger__label-end">History
+              <svg class="history-trigger__arrow" viewBox="0 0 16 16" width="16" height="16" fill="none"
+                stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M2 8h11m-4-4 4 4-4 4"/>
+              </svg>
+            </span>
+          </span>
+          <span class="history-trigger__cover">
+            <img src="assets/history/cover.webp" width="1200" height="820" alt="">
+            <svg class="history-trigger__chevron" viewBox="0 0 24 24" width="24" height="24" fill="none"
+              stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="m9 5 7 7-7 7"/>
+            </svg>
+          </span>
         </button>
       </div>
     </section>
